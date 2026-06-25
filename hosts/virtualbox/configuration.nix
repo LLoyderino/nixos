@@ -27,9 +27,12 @@
   };
 
   # Packages
-  users.users.lloyd.packages = with pkgs; [
-    # User packages
-  ];
+  users.users.lloyd = {
+    extraGroups = [ "vboxsf" ];
+    packages = with pkgs; [
+      # User packages
+    ];
+  };
 
   environment.systemPackages = with pkgs; [
     dmenu
