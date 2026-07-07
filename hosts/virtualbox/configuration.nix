@@ -26,6 +26,12 @@
     patches = [ ./dwm.patch ];
   };
 
+  # Keyboards
+  services.xserver.xkb = {
+    layout = "us,pl";
+    variant = "";
+  };
+
   # Packages
   users.users.lloyd = {
     extraGroups = [ "vboxsf" ];
