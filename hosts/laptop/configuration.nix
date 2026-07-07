@@ -8,21 +8,30 @@
     ];
 
   # Enable the X11 windowing system.
-  services.xserver = {
-    enable = true;
+  services.xserver.enable = true;
 
-    desktopManager.xterm.enable = false;
-    windowManager.i3 = {
-      enable = true;
-      extraPackages = with pkgs; [
-        dmenu
-        i3status
-        st
-      ];
-    };
-  };
+  # Enable the GNOME Desktop Environment.
+  services.displayManager.gdm.enable = true;
+  services.desktopManager.gnome.enable = true;
+  services.gnome.core-apps.enable = false;
+  services.udev.packages = with pkgs; [ gnome-settings-daemon ];
 
-  programs.i3lock.enable = true;
+  users.users.lloyd.packages = with pkgs; [
+    ghostty
+  ];
+
+  environment.systemPackages = with pkgs; [
+    # Gnome apps that I actually use
+    geary
+    gnome-calculator
+    gnome-calendar
+    nautilus
+
+    # Extra Gnome goodies
+    gnomeExtensions.appindicator
+    gnomeExtensions.caffeine
+    gnomeExtensions.dash-to-dock
+  ];
 
   # Bluetooth
   hardware.bluetooth = {
