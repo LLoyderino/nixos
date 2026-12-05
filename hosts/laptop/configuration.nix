@@ -27,6 +27,7 @@
       gimp3
       libreoffice-fresh
       mpv
+      opencode
       pdfarranger
       tor-browser
     ];
