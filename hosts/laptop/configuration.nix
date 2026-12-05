@@ -20,9 +20,12 @@
   services.gnome.core-apps.enable = false;
   services.udev.packages = with pkgs; [ gnome-settings-daemon ];
 
-  users.users.lloyd.packages = with pkgs; [
-
-  ];
+  users.users.lloyd = {
+    extraGroups = [ "scanner" "lp" ];
+    packages = with pkgs; [
+      pdfarranger
+    ];
+  };
 
   environment.systemPackages = with pkgs; [
     # Gnome apps that I actually use

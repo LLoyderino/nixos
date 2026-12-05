@@ -62,7 +62,7 @@
   users.users.lloyd = {
     isNormalUser = true;
     description = "LLoyd";
-    extraGroups = [ "networkmanager" "wheel" "libvirt" "scanner" "lp" ];
+    extraGroups = [ "networkmanager" "wheel" "libvirt" ];
     shell = pkgs.zsh;
     packages = with pkgs; [
       anki-bin
@@ -71,7 +71,6 @@
       ibm-plex
       libreoffice-fresh
       mpv
-      pdfarranger
 
       # Browsers
       firefox-devedition
