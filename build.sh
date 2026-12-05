@@ -6,7 +6,7 @@ if [ -f .env ]; then
 fi
 
 HOST="${1:-${NIXOS_HOST:-laptop}}"
-CONFIG_PATH="$(dirname "$0")/hosts/$HOST/configuration.nix"
+CONFIG_PATH="$(realpath "$(dirname "$0")/hosts/$HOST/configuration.nix")"
 
 if [ ! -f "$CONFIG_PATH" ]; then
     echo "Error: Configuration for host '$HOST' not found at $CONFIG_PATH" >&2
