@@ -5,10 +5,6 @@
 { config, pkgs, ... }:
 
 {
-  # Bootloader.
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
-
   # Nix
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
