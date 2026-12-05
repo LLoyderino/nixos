@@ -30,7 +30,6 @@
 
   environment.systemPackages = with pkgs; [
     # Gnome apps that I actually use
-    geary
     gnome-calculator
     gnome-calendar
     nautilus
