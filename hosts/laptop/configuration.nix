@@ -21,7 +21,7 @@
   services.udev.packages = with pkgs; [ gnome-settings-daemon ];
 
   users.users.lloyd.packages = with pkgs; [
-    ghostty
+
   ];
 
   environment.systemPackages = with pkgs; [

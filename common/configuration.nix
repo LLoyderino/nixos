@@ -71,7 +71,6 @@
       ibm-plex
       libreoffice-fresh
       mpv
-      opencode
       pdfarranger
 
       # Browsers
