@@ -65,23 +65,14 @@
     extraGroups = [ "networkmanager" "wheel" "libvirt" ];
     shell = pkgs.zsh;
     packages = with pkgs; [
-      anki-bin
-      ghostty
-      gimp3
-      ibm-plex
-      libreoffice-fresh
-      mpv
-
-      # Browsers
-      firefox-devedition
-      google-chrome
-      tor-browser
-
-      # Emacs
       aspell
       aspellDicts.en
       emacs
       emacsPackages.pdf-tools
+      firefox-devedition
+      ghostty
+      google-chrome
+      ibm-plex
     ];
   };
 

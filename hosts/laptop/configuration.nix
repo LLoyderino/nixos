@@ -23,7 +23,12 @@
   users.users.lloyd = {
     extraGroups = [ "scanner" "lp" ];
     packages = with pkgs; [
+      anki-bin
+      gimp3
+      libreoffice-fresh
+      mpv
       pdfarranger
+      tor-browser
     ];
   };
 
