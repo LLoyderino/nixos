@@ -70,10 +70,12 @@
     shell = pkgs.zsh;
     packages = with pkgs; [
       anki-bin
+      ghostty
       gimp3
       ibm-plex
       libreoffice-fresh
       mpv
+      opencode
       pdfarranger
 
       # Browsers
