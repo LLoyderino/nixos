@@ -74,7 +74,6 @@
       aspell
       aspellDicts.en
       emacs
-      emacsPackages.pdf-tools
       firefox-devedition
       ghostty
       google-chrome
