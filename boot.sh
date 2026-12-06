@@ -14,4 +14,4 @@ if [ ! -f "$CONFIG_PATH" ]; then
 fi
 
 echo "Building NixOS for host: $HOST"
-sudo NIXOS_CONFIG="$CONFIG_PATH" nixos-rebuild build
+sudo NIXOS_CONFIG="$CONFIG_PATH" nixos-rebuild boot
