@@ -24,6 +24,9 @@
   services.gnome.core-apps.enable = false;
   services.udev.packages = with pkgs; [ gnome-settings-daemon ];
 
+  # Fix VMware cursor rendering bug on Wayland
+  environment.sessionVariables.GDK_BACKEND = "x11";
+
   users.users.lloyd.packages = with pkgs; [
     opencode
   ];
