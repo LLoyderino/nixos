@@ -35,6 +35,7 @@
     # Gnome apps that I actually use
     gnome-calculator
     gnome-calendar
+    loupe
     nautilus
 
     # Extra Gnome goodies
